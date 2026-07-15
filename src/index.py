@@ -25,4 +25,4 @@ agent = create_agent(
 response = agent.invoke(
     {"messages": [{"role": "user", "content": "What is the weather like in New York?"}]}
 )
-print(response["messages"][-1])
+print(response["messages"][-1].content)
